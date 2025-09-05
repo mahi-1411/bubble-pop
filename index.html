@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bubble Pop Dream: Bubble Shoot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="home-container">
+        <h1>Bubble Pop Dream</h1>
+        <div id="rules">
+            <h2>How to Play</h2>
+            <ul>
+                <li>Shoot bubbles to match 3 or more of the same color to pop them.</li>
+                <li>Clear as many bubbles as you can before they reach the bottom.</li>
+                <li>Use your mouse to aim and click to shoot.</li>
+                <li>Score points for every bubble popped!</li>
+            </ul>
+            <button id="startBtn">Start Game</button>
+        </div>
+    </div>
+    <div id="game-container" style="display:none;">
+        <canvas id="gameCanvas" width="600" height="600"></canvas>
+        <div id="ui" style="flex-direction: column; align-items: flex-start;">
+            <div id="left-controls" style="display: flex; flex-direction: column; align-items: flex-start; margin-bottom: 8px;">
+        
+
+            </div>
+            <div id="main-controls" style="display: flex; gap: 16px; align-items: center;">
+                <button id="prevBtn">Previous</button>
+                <button id="restartBtn">Restart</button>
+                <button id="stopBtn">Stop</button>
+                <button id="continueBtn">Continue</button>
+                <button id="levelBtn">Level</button>
+                <span id="score">Score: 0</span>
+            </div>
+        </div>
+    </div>
+    <audio id="shotSound" src="https://cdn.pixabay.com/audio/2022/03/15/audio_115b6b2e3b.mp3" preload="auto"></audio>
+    <audio id="celebrateSound" src="https://cdn.pixabay.com/audio/2022/03/15/audio_115b6b2e3b.mp3" preload="auto"></audio>
+    <script src="game.js"></script>
+</body>
+</html>
